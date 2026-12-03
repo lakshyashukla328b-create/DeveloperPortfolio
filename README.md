@@ -29,4 +29,4 @@ My goal is to become an AI Engineer and develop practical skills through project
 ## Connect With Me
 
 - **GitHub:** https://github.com/lakshyashukla328b-create
-- **LinkedIn:** Add your LinkedIn profile URL here
+- **LinkedIn:** https://www.linkedin.com/in/lakshya-shukla-7ab526339?utm_source=share_via&utm_content=profile&utm_medium=member_android
