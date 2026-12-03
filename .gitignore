@@ -1,0 +1,5 @@
+<CodeBlock language="gitignore">pycache/
+*.pyc
+.env
+.DS_Store
+</CodeBlock>

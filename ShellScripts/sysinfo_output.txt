@@ -1,0 +1,24 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Lakshya Shukla
+Roll Number: 2601730099
+Date: Wed Dec  2 19:33:25 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: 13th Gen Intel(R) Core(TM) i5-13420H
+Number of Cores: 12
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.6Gi
+Used Memory: 525Mi
+
+---------- TOP 3 PROCESSES BY CPU ----------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24200 15384 ?        Ss   19:24   0:00 /sbin/init
+lakshya      661  0.0  0.0   6268  5544 pts/0    Ss   19:31   0:00 -bash
+root         129  0.0  0.3  44096 29708 ?        Ss   19:24   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+
+======================================
+Report generated successfully.
+======================================
